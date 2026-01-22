@@ -85,9 +85,9 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
 
     // Open in a new tab with GitHub Pages URL if it's a GitHub repository
     // or open the GitHub repository directly
-    if (repoPath.includes("atifashraf46")) {
+    if (repoPath.includes("Md-AdeebKhan")) {
       const repoName = repoPath.split("/").pop()
-      window.open(`https://atifashraf46.github.io/${repoName}`, "_blank")
+      window.open(`https://md-adeebkhan.github.io/${repoName}`, "_blank")
     } else {
       window.open(github, "_blank")
     }

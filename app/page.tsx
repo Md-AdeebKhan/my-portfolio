@@ -25,16 +25,16 @@ export default function Home() {
 
   const aboutItems = [
     {
-      title: "Software Engineer",
-      description: "Passionate about building robust and scalable applications with clean, maintainable code.",
+      title: "AI Engineer",
+      description: "Designing and building production-ready Generative AI systems using LLMs, RAG pipelines, and agent-based workflows.",
     },
     {
-      title: "Problem Solver",
-      description: "Approaching complex challenges with analytical thinking and creative solutions.",
+      title: "Generative AI & LLM Specialist",
+      description: "Working with LLMs, RAG pipelines, and agent-based workflows to build production-ready AI solutions.",
     },
     {
-      title: "Continuous Learner",
-      description: "Always expanding my knowledge and staying current with emerging technologies.",
+      title: "Generative AI Systems Builder",
+      description: "Building AI-powered applications using LLMs, RAG pipelines, prompt engineering, and intelligent agents.",
     },
   ]
 
@@ -105,7 +105,7 @@ export default function Home() {
         <div className="container flex h-16 items-center justify-between">
           <div className="font-bold text-xl font-heading text-white">
             <Link href="/" className="hover:text-blue-400 transition-colors duration-300 flex items-center">
-              <span className="text-blue-500">M</span>AH
+              <span className="text-blue-500">A</span>DEEB
               <span className="ml-2 h-1.5 w-1.5 rounded-full bg-blue-500 animate-pulse"></span>
             </Link>
           </div>
@@ -122,13 +122,13 @@ export default function Home() {
           </nav>
           <div className="flex items-center gap-2">
             {[
-              { icon: <Github className="h-5 w-5" />, href: "https://github.com/atifashraf46", label: "GitHub" },
+              { icon: <Github className="h-5 w-5" />, href: "https://github.com/Md-AdeebKhan", label: "GitHub" },
               {
                 icon: <Linkedin className="h-5 w-5" />,
-                href: "https://www.linkedin.com/in/mohammadatifhussain",
+                href: "https://www.linkedin.com/in/mohammed-adeeb-ahmed-khan-ab849a30a/",
                 label: "LinkedIn",
               },
-              { icon: <Mail className="h-5 w-5" />, href: "mailto:atifashraf341@gmail.com", label: "Email" },
+              { icon: <Mail className="h-5 w-5" />, href: "mailto:mdadeeb1093@gmail.com", label: "Email" },
             ].map((social, index) => (
               <Button
                 key={index}
@@ -201,7 +201,7 @@ export default function Home() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.4, duration: 0.8 }}
                 >
-                  Mohammad Atif Hussain
+                  Mohammed Adeeb Ahmed Khan
                 </motion.h1>
                 <motion.div
                   className="h-1 w-20 bg-blue-500 mt-4"
@@ -218,8 +218,8 @@ export default function Home() {
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.8, duration: 0.8 }}
               >
-                Aspiring software developer skilled in Python, JavaScript, and full-stack web development. Passionate
-                about problem-solving and scalable application design.
+                 AI Engineer focused on building intelligent systems using machine learning, Generative AI, and
+                 LLM-powered applications with real-world impact.
               </motion.p>
 
               <motion.div
@@ -243,7 +243,7 @@ export default function Home() {
                   asChild
                 >
                   <a
-                    href="https://drive.google.com/file/d/1SI6D8BTwS4ZgACDBlB_pwgpTKLZyVAaw/view?usp=drive_link"
+                    href="https://drive.google.com/file/d/1fu5-oob18ByfedM5FRjLEzIJuQ0kAnw1/view?usp=sharing"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -262,7 +262,7 @@ export default function Home() {
             >
               <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-2 border-blue-500/30 shadow-[0_0_30px_rgba(59,130,246,0.3)]">
                 <div className="absolute inset-0 bg-gradient-to-tr from-blue-500/20 to-purple-500/20 mix-blend-overlay"></div>
-                <Image src="/profile-image.png" alt="Mohammad Atif Hussain" fill className="object-cover" priority />
+                <Image src="/profile-image.png" alt="Mohammed Adeeb Ahmed Khan" fill className="object-cover" priority />
 
                 {/* Animated glow effect */}
                 <div className="absolute inset-0 bg-gradient-to-r from-blue-500/0 via-blue-500/30 to-blue-500/0 animate-glow-slide"></div>
@@ -291,7 +291,7 @@ export default function Home() {
                 <div className="absolute inset-0 bg-gradient-to-tr from-blue-600/20 to-purple-500/20 mix-blend-overlay group-hover:opacity-0 transition-opacity duration-300"></div>
                 <Image
                   src="/profile-image.png"
-                  alt="Mohammad Atif Hussain"
+                  alt="Mohammed Adeeb Ahmed Khan"
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
@@ -337,36 +337,35 @@ export default function Home() {
               </div>
 
               <p className="text-white/80">
-                Hello! I'm Md Atif Hussain, a passionate and driven software developer with a strong foundation in
-                full-stack web development and a love for solving real-world problems through code.
+                Hello! I'm Mohammed Adeeb Ahmed Khan, an AI Engineer with a strong interest in building intelligent
+                systems that solve real-world problems using machine learning and Generative AI.
               </p>
 
               <p className="text-white/80">
-                I recently graduated with a B.Tech in Computer Science and Engineering (Artificial Intelligence and
-                Machine Learning) from Jyothishmathi Institute of Technology and Science, affiliated with JNTUH. My time
-                at college shaped my technical skills and problem-solving mindset, giving me hands-on experience with
-                technologies like Python, JavaScript, React.js, Node.js, Flask, and REST APIs. I also completed a
-                Salesforce Developer internship at Smart InternZ, where I built CRM automation tools using Apex and
-                integrated Salesforce APIs to streamline workflows.
+                I hold a B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence
+                and Machine Learning. During my academic journey, I developed a solid foundation in Python, data
+                analysis, machine learning concepts, and practical AI applications, including model building and
+                experimentation.
+
               </p>
 
               <p className="text-white/80">
-                Beyond academics, I was an active member of the Techspartens Club, where I organized tech events and
-                developed strong leadership and team coordination skills. I continuously upskill through workshops and
-                certifications in Web Development, Cloud Computing, AWS, and Data Structures.
+                Alongside academics, I actively upskilled through hands-on projects, certifications, and self-driven
+                learning in areas such as Generative AI, large language models, prompt engineering, and AI-powered
+                application development.
               </p>
 
               <p className="text-white/80">
-                I'm enthusiastic about joining a forward-thinking team where I can contribute, learn, and grow as a
-                developer. I'm open to relocation and ready to take on exciting challenges in the tech industry.
+                I am eager to work in an environment where I can apply my AI skills, learn from real-world systems,
+                and contribute to building scalable, impactful AI-driven solutions.
               </p>
 
               <div className="grid grid-cols-2 gap-4 pt-4">
                 {[
-                  { label: "Name", value: "Mohammad Atif Hussain" },
-                  { label: "Email", value: "atifashraf341@gmail.com" },
-                  { label: "Location", value: "Hyderabad" },
-                  { label: "Availability", value: "Full-time & immediate joining" },
+                  { label: "Name", value: "Mohammed Adeeb Ahmed Khan" },
+                  { label: "Email", value: "mdadeeb1093@gmail.com" },
+                  { label: "Location", value: "Hyderabad, India" },
+                  { label: "Availability", value: "Open to opportunities" },
                 ].map((item, index) => (
                   <div key={index} className="space-y-1">
                     <p className="text-blue-400 text-sm">{item.label}:</p>
@@ -388,8 +387,8 @@ export default function Home() {
         {/* Skills Section */}
         <Section id="skills" title="My Skills" className="bg-gradient-to-b from-black via-blue-950/20 to-black">
           <div className="grid gap-8 md:grid-cols-2">
-            <SkillCard title="Frontend Development" skills={frontendSkills} icon="/icons/frontend.png" />
-            <SkillCard title="Backend Development" skills={backendSkills} icon="/icons/backend.png" />
+            <SkillCard title="Machine Learning & AI" skills={frontendSkills} icon="/icons/frontend.png" />
+            <SkillCard title="Backend & AI Systems" skills={backendSkills} icon="/icons/backend.png" />
           </div>
 
           <div className="mt-12">
@@ -427,7 +426,7 @@ export default function Home() {
               asChild
             >
               <a
-                href="https://drive.google.com/file/d/1SI6D8BTwS4ZgACDBlB_pwgpTKLZyVAaw/view?usp=drive_link"
+                href="https://drive.google.com/file/d/1fu5-oob18ByfedM5FRjLEzIJuQ0kAnw1/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -447,14 +446,17 @@ export default function Home() {
 
               <div className="relative pl-6 border-l border-blue-500/30 space-y-10">
                 <ResumeItem
-                  title="Salesforce Developer Internship"
-                  organization="Smart InternZ"
-                  period="Nov 2023 – Dec 2023"
+                  title="Generative AI Engineer - Project-Based Internship"
+                  organization="Project-Based"
+                  period="6 Months"
                   description={[
-                    "Completed an 8-week Salesforce Developer internship at Smart InternZ.",
-                    "Developed CRM automation solutions using Apex and improved data management workflows by integrating Salesforce APIs.",
+                    "Designed and developed production-ready LLM-powered applications focused on real-world use cases.",
+                    "Built a document-based Retrieval-Augmented Generation (RAG) system enabling contextual question answering over PDFs using vector databases.",
+                    "Developed a LangGraph-based stateful conversational system with persistent memory and session management.",
+                    "Implemented an agentic AI assistant capable of tool calling, web search, and real-time data retrieval using external APIs.",
                   ]}
-                  tags={["Salesforce", "Apex", "CRM", "API Integration"]}
+                  tags={["Generative AI", "RAG System", "LangChain", "LangGraph", "LLMS", "Vector Databases", "Agentic AI"
+]}
                   index={0}
                 />
               </div>
@@ -471,17 +473,17 @@ export default function Home() {
                 <ResumeItem
                   title="B.Tech in Computer Science and Engineering (AI & ML)"
                   organization="Jyothishmathi Institute of Technology and Science, JNTUH"
-                  period="2021 - 2025"
-                  description={["Graduate | CGPA (Present): 7.6"]}
+                  period="2022 - 2025"
+                  description={["B.Tech Graduate | Specialization in AI & ML"]}
                   tags={["Computer Science", "AI", "ML"]}
                   index={0}
                 />
                 <ResumeItem
-                  title="MPC with Computer Science"
-                  organization="Trinity Junior College"
-                  period="2019 - 2021"
-                  description={["Grad 2021 | Percentage: 90.6%"]}
-                  tags={["Computer Science"]}
+                  title="Diploma in Engineering"
+                  organization="Vivekananda Institute of Technology and Science"
+                  period="2019 - 2022"
+                  description={["Completed diploma education with a strong foundation in engineering principles, problem-solving, and technical fundamentals."]}
+                  tags={["Engineering", "Problem-Solving"]}
                   index={1}
                 />
               </div>
@@ -563,10 +565,10 @@ export default function Home() {
                 </h3>
 
                 {[
-                  { icon: "/icons/email.png", text: "atifashraf341@gmail.com", label: "Email" },
-                  { icon: "/icons/phone.png", text: "+91 9347252368", label: "Phone" },
-                  { icon: "/icons/location.png", text: "Hyderabad", label: "Location" },
-                  { icon: "/icons/availability.png", text: "Available", label: "Status" },
+                  { icon: "/icons/email.png", text: "mdadeeb1093@gmail.com", label: "Email" },
+                  { icon: "/icons/phone.png", text: "+91 8688259177", label: "Phone" },
+                  { icon: "/icons/location.png", text: "Hyderabad, India", label: "Location" },
+                  { icon: "/icons/availability.png", text: "Open to opportunities", label: "Status" },
                 ].map((item, index) => (
                   <div key={index} className="flex items-center gap-3 group">
                     <div className="p-2 rounded-md bg-blue-500/10 text-blue-400 group-hover:bg-blue-500/20 group-hover:text-blue-300 transition-all duration-300">
@@ -583,13 +585,13 @@ export default function Home() {
                   <h4 className="text-white font-medium mb-3">Connect with me:</h4>
                   <div className="flex gap-3">
                     {[
-                      { icon: "/icons/github.png", href: "https://github.com/atifashraf46", label: "GitHub" },
+                      { icon: "/icons/github.png", href: "https://github.com/Md-AdeebKhan", label: "GitHub" },
                       {
                         icon: "/icons/linkedin.png",
-                        href: "https://www.linkedin.com/in/mohammadatifhussain",
+                        href: "https://www.linkedin.com/in/mohammed-adeeb-ahmed-khan-ab849a30a/",
                         label: "LinkedIn",
                       },
-                      { icon: "/icons/email.png", href: "mailto:atifashraf341@gmail.com", label: "Email" },
+                      { icon: "/icons/email.png", href: "mailto:mdadeeb1093@gmail.com", label: "Email" },
                     ].map((social, index) => (
                       <Link
                         key={index}
@@ -613,7 +615,7 @@ export default function Home() {
                   Send Me a Message
                 </h3>
 
-                <form className="space-y-4" action="https://formsubmit.co/atifashraf341@gmail.com" method="POST">
+                <form className="space-y-4" action="https://formsubmit.co/mdadeeb1093@gmail.com" method="POST">
                   <input type="hidden" name="_subject" value="New portfolio contact message!" />
                   <input type="hidden" name="_captcha" value="false" />
                   <input type="hidden" name="_next" value={typeof window !== "undefined" ? window.location.href : ""} />
@@ -628,7 +630,7 @@ export default function Home() {
                         name="name"
                         required
                         className="flex h-10 w-full rounded-md border border-blue-500/30 bg-white/5 px-3 py-2 text-sm text-white ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-white/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 transition-all duration-300"
-                        placeholder="Your name"
+                        placeholder="Full Name"
                       />
                     </div>
                     <div className="space-y-2">
@@ -641,7 +643,7 @@ export default function Home() {
                         type="email"
                         required
                         className="flex h-10 w-full rounded-md border border-blue-500/30 bg-white/5 px-3 py-2 text-sm text-white ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-white/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 transition-all duration-300"
-                        placeholder="Your email"
+                        placeholder="Email Address"
                       />
                     </div>
                   </div>
@@ -654,7 +656,7 @@ export default function Home() {
                       name="subject"
                       required
                       className="flex h-10 w-full rounded-md border border-blue-500/30 bg-white/5 px-3 py-2 text-sm text-white ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-white/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 transition-all duration-300"
-                      placeholder="Subject"
+                      placeholder="Reason for contacting"
                     />
                   </div>
                   <div className="space-y-2">
@@ -666,7 +668,7 @@ export default function Home() {
                       name="message"
                       required
                       className="flex min-h-[120px] w-full rounded-md border border-blue-500/30 bg-white/5 px-3 py-2 text-sm text-white ring-offset-background placeholder:text-white/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 transition-all duration-300"
-                      placeholder="Your message"
+                      placeholder="Write your message here"
                     ></textarea>
                   </div>
                   <Button
@@ -689,17 +691,17 @@ export default function Home() {
 
         <div className="container flex flex-col items-center justify-between gap-4 md:flex-row relative z-10">
           <p className="text-center text-sm leading-loose text-white/60 md:text-left">
-            © {new Date().getFullYear()} Mohammad Atif Hussain. All rights reserved.
+            © {new Date().getFullYear()} Mohammed Adeeb Ahmed Khan. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             {[
-              { icon: <Github className="h-5 w-5" />, href: "https://github.com/atifashraf46", label: "GitHub" },
+              { icon: <Github className="h-5 w-5" />, href: "https://github.com/Md-AdeebKhan", label: "GitHub" },
               {
                 icon: <Linkedin className="h-5 w-5" />,
-                href: "https://www.linkedin.com/in/mohammadatifhussain",
+                href: "https://www.linkedin.com/in/mohammed-adeeb-ahmed-khan-ab849a30a/",
                 label: "LinkedIn",
               },
-              { icon: <Mail className="h-5 w-5" />, href: "mailto:atifashraf341@gmail.com", label: "Email" },
+              { icon: <Mail className="h-5 w-5" />, href: "mailto:mdadeeb1093@gmail.com", label: "Email" },
             ].map((social, index) => (
               <Button
                 key={index}
@@ -905,61 +907,42 @@ function ResumeItem({
 // Sample data - replace with your own
 const projects = [
   {
-    title: "Amazon Clone",
-    description: "A responsive Amazon clone website with product listings and UI elements.",
-    image: "/project-amazon.png",
-    technologies: ["HTML", "CSS", "Bootstrap"],
-    github: "https://github.com/atifashraf46/Amazon-Clone",
-    demo: "https://github.com/atifashraf46/Amazon-Clone",
+    title: "RAG-Document Based Q&A System",
+    description: "Built a Retrieval-Augmented Generation (RAG) system to enable contextual question answering over uploaded PDF documents using vector search.",
+    image: "/rag.png",
+    technologies: ["Python", "LangChain", "ChromaDB", "HuggingFace", "Groq", "Streamlit"],
+    github: "https://github.com/Md-AdeebKhan/RAG_LLM_InteractiveAssistant",
+    demo: "https://ragassistantbotadeeb.streamlit.app/",
   },
   {
-    title: "Rock-Paper-Scissors Game",
-    description: "Interactive game with score tracking and animations.",
-    image: "/project-rockpaper.png",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/atifashraf46/MICRO.IT/tree/main/ROCK-PAPER-SESSIOR",
-    demo: "https://github.com/atifashraf46/MICRO.IT/tree/main/ROCK-PAPER-SESSIOR",
+    title: "LangGraph-Based stateful conversational system",
+    description: "Developed a stateful conversational AI system using LangGraph with persistent memory and session-based conversation handling.",
+    image: "/langgraph.png",
+    technologies: ["Python", "LangGraph", "LangChain", "Groq LLM", "Streamlit"],
+    github: "https://github.com/Md-AdeebKhan/LangGraph-Streamlit-Chatbot",
+    demo: "https://langgraph-chatbot-1.streamlit.app/",
   },
   {
-    title: "Tic-Tac-Toe Game",
-    description: "Classic Tic-Tac-Toe game with win detection and player turns.",
-    image: "/project-tictactoe.png",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    github: "https://github.com/atifashraf46/MICRO.IT/tree/main/TIC-TAC-TOE",
-    demo: "https://github.com/atifashraf46/MICRO.IT/tree/main/TIC-TAC-TOE",
-  },
-  {
-    title: "Hourly Bus Demand Prediction",
-    description: "Machine learning model to predict hourly bus demand based on historical data.",
-    image: "/project-bus.png",
-    technologies: ["Python", "Machine Learning", "Data Analysis"],
-    github: "#",
-    demo: "#",
-  },
-  {
-    title: "Fetal Brain Abnormality Detection",
-    description: "AI-based system for detecting abnormalities in fetal brain scans.",
-    image: "/project-brain.png",
-    technologies: ["Python", "Deep Learning", "Computer Vision"],
-    github: "#",
+    title: "Agentic AI Assistant",
+    description: "Implemented an agent-based AI assistant capable of tool calling, live web search, and real-time data retrieval.",
+    image: "/agent.png",
+    technologies: ["Python", "LangChain Agents", "Groq API", "DuckDuckGo API"],
+    github: "https://github.com/Md-AdeebKhan/Agentic-LangChain",
     demo: "#",
   },
 ]
 
 const frontendSkills = [
-  { name: "HTML/CSS", level: 95 },
-  { name: "JavaScript", level: 90 },
-  { name: "React", level: 85 },
-  { name: "Bootstrap", level: 90 },
-  { name: "UI/UX", level: 80 },
+  { name: "HTML/CSS", level: 70 },
+  { name: "Basic UI Development", level: 60 },
 ]
 
 const backendSkills = [
   { name: "Python", level: 90 },
-  { name: "Node.js", level: 80 },
-  { name: "MongoDB", level: 75 },
-  { name: "SQL", level: 70 },
-  { name: "Flask", level: 75 },
+  { name: "SQL", level: 80 },
+  { name: "Streamlit", level: 85 },
+  { name: "REST API Integration", level: 80 },
+  { name: "Document Processing", level: 85 },
 ]
 
 const softSkills = [
@@ -980,7 +963,7 @@ const softSkills = [
   },
   {
     name: "Critical Thinking",
-    level: 89,
+    level: 90,
     description: "Analyzes project requirements deeply and proposes optimal solutions before implementation.",
   },
   {
@@ -990,7 +973,7 @@ const softSkills = [
   },
   {
     name: "Initiative & Self-Motivation",
-    level: 91,
+    level: 90,
     description: "Proactively takes responsibility and continues learning outside the job scope.",
   },
   {
@@ -1001,107 +984,69 @@ const softSkills = [
 ]
 
 const otherSkills = [
+  "RAG Systems",
+  "Agentic AI",
+  "Vector Databases",
+  "LangChain",
+  "LangGraph",
+  "HuggingFace",
+  "Ollama",
+  "Groq API",
+  "Prompt Engineering",
+  "Conversational Memory",
   "Git",
   "GitHub",
-  "Responsive Design",
-  "RESTful APIs",
-  "TypeScript",
-  "UI/UX Design",
-  "AWS",
-  "Salesforce",
-  "Apex",
+  "Jupyter Notebook",
+  "VS Code",
+  "PyCharm",
+  "Google Colab",
+  "MS Office",
 ]
 
 const certifications = [
   {
-    title: "Salesforce Developer",
-    issuer: "Smart InternZ",
-    date: "December 2023",
+    title: "Oracle Generative AI Professional",
+    issuer: "Oracle",
+    date: "2024",
     description:
-      "Completed an 8-week Salesforce Developer internship at Smart InternZ. Developed CRM automation solutions using Apex and improved data management workflows by integrating Salesforce APIs.",
-    image: "/cert-salesforce.png",
-    link: "https://drive.google.com/file/d/1JFdFyjLgyD_66oUD9rbLDkrqplBHQ_1a/view?usp=drive_link",
+      "Professional certification covering Generative AI concepts, LLM fundamentals, prompt engineering, and real-world AI use cases.",
+    image: "/certifications/oracle-genai.jpg",
+    link: "https://drive.google.com/file/d/1UUEuu7lepPqD1xHxpS6hmFGVyBBdmwao/view?usp=sharing",
   },
   {
-    title: "Responsive Web Design",
-    issuer: "freeCodeCamp",
-    date: "2023",
-    description:
-      "This certification involved 300+ hours of learning and hands-on practice, covering everything from: ✅ HTML & CSS ✅ Flexbox & Grid ✅ Responsive layouts ✅ Web accessibility ✅ Real-world projects. Building pixel-perfect and responsive websites that adapt across devices is no longer just a concept for me — it's a skill I now own! 💪💻",
-    image: "/cert-responsive.png",
-    link: "https://drive.google.com/file/d/1BrFSP05FIUbgoXwwj8dza4Qc0wTuRuhf/view?usp=drive_link",
-  },
-  {
-    title: "JavaScript Algorithms and Data Structures",
-    issuer: "freeCodeCamp",
-    date: "2023",
-    description:
-      "Representing over 300+ hours of focused learning and hands-on coding. Throughout this journey, I've built a solid foundation in: ✅ JavaScript ES6 ✅ Functional Programming ✅ Object-Oriented Programming ✅ Recursion, Algorithms & Big-O Thinking ✅ Working with Arrays, Objects, Stacks, Queues, Linked Lists ✅ Dynamic Programming, Search and Sorting Algorithms ✅ Debugging and writing clean, testable code",
-    image: "/cert-javascript.png",
-    link: "https://drive.google.com/file/d/1Q890g8Ejq8pKKzT1n9ccfERzbkFPnGA8/view?usp=drive_link",
-  },
-  {
-    title: "MongoDB",
-    issuer: "MongoDB University",
-    date: "2023",
-    description: "Comprehensive training on MongoDB database design, querying, and administration.",
-    image: "/cert-mongodb.png",
-    link: "https://drive.google.com/drive/folders/1Jo34XoksdA-_Sd4X_grHAHQdNuoQeTVl?usp=drive_link",
-  },
-  {
-    title: "Python Programming Lesson",
+    title: "Python Programming",
     issuer: "CodeTantra",
     date: "2022",
-    description: "Mastered Python programming fundamentals, data structures, and application development.",
-    image: "/cert-python.png",
-    link: "https://drive.google.com/file/d/1SVDIOEqK-m15N9UWvsEwF3F3rocr4Nng/view?usp=drive_link",
+    description:
+      "Strong foundation in Python programming, control flow, functions, and problem-solving techniques.",
+    image: "/certifications/python.jpg",
+    link: "https://drive.google.com/file/d/1lJit0c_Blx3gX2Kn3Xid7qk0Kr-0xZUa/view?usp=sharing",
   },
   {
-    title: "Data Structures Using Python Programming",
+    title: "Data Structures Using Python",
     issuer: "CodeTantra",
     date: "2022",
-    description: "Advanced course on implementing and using data structures in Python for efficient algorithms.",
-    image: "/cert-datastructures.png",
-    link: "https://drive.google.com/file/d/1oAyE66ffIh703uogz1quSqS8JigoOTVQ/view?usp=drive_link",
+    description:
+      "Hands-on experience with data structures and algorithmic problem-solving using Python.",
+    image: "/certifications/python-dsa.jpg",
+    link: "https://drive.google.com/file/d/1rc7UaX45LXHxwD8552ICzJub8WieHFeH/view?usp=sharing",
   },
   {
-    title: "PCAP: Programming Essentials in Python",
-    issuer: "Cisco Networking Academy®",
-    date: "2022",
-    description: "Professional certification in Python programming covering core concepts and best practices.",
-    image: "/cert-pcap.png",
-    link: "https://drive.google.com/file/d/1Tcb_X7QC50FBb37Xfiu6kjTW6yK5wCWk/view?usp=drive_link",
-  },
-  {
-    title: "AWS S3 Basics",
-    issuer: "Coursera",
+    title: "Data Analytics Essentials",
+    issuer: "Cisco Networking Academy",
     date: "2023",
-    description: "Learned AWS S3 storage service fundamentals, configuration, and best practices.",
-    image: "/cert-aws.png",
-    link: "https://drive.google.com/file/d/1xFjecwXXBc5dZfJCXcVmHzjANYfZHsub/view?usp=drive_link",
-  },
-  {
-    title: "L'OREAL Sustainability Challenge",
-    issuer: "Unstop",
-    date: "2023",
-    description: "Participated in developing sustainable solutions for the beauty industry.",
-    image: "C:\Users\atifa\OneDrive\Desktop\cover images\certificate cvr img\lorel.png",
-    link: "https://drive.google.com/file/d/10tCqBHnrvlgr_lpt1S_VK10kNYJbxd7t/view?usp=drive_link",
-  },
-  {
-    title: "Humane-R Presents: Lead, Engage, Inspire",
-    issuer: "Unstop",
-    date: "2023",
-    description: "Leadership and team management training program focused on engagement and inspiration.",
-    image: "/cert-humaner.png",
-    link: "https://drive.google.com/file/d/1C_kJAm8ubbxrRJYBFfYIJGZeAu0cxLQU/view?usp=drive_link",
+    description:
+      "Learned core data analytics concepts including data collection, analysis, and interpretation.",
+    image: "/certifications/cisco-data-analytics.jpg",
+    link: "https://drive.google.com/file/d/14l-YrxraQJMJ7ggX139Bet4OsqQ6TEuE/view?usp=sharing",
   },
   {
     title: "National Level Hackathon",
-    issuer: "Hackathon Organization",
+    issuer: "Hackathon Event",
     date: "2023",
-    description: "Participated in a national-level hackathon, developing innovative solutions under time constraints.",
-    image: "C:\Users\atifa\OneDrive\Desktop\cover images\certificate cvr img\hacthon.png",
-    link: "https://drive.google.com/file/d/1ynG6xl9kh4thI5cP_BMc_ISRx9iDUl1M/view?usp=drive_link",
+    description:
+      "Participated in a national-level hackathon, collaborating on real-world problem-solving under time constraints.",
+    image: "/certifications/hackathon.jpg",
+    link: "https://drive.google.com/file/d/1v5cj9LqWd20sn0Bd9pcBrvTokJMIbJVy/view?usp=sharing",
   },
 ]

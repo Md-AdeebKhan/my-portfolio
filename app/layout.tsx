@@ -20,8 +20,8 @@ const playfair = Playfair_Display({
 })
 
 export const metadata = {
-  title: "Mohammad Atif Hussain - Portfolio",
-  description: "Professional portfolio showcasing projects, skills, and certifications of Mohammad Atif Hussain",
+  title: "Mohammed Adeeb Ahmed Khan - Portfolio",
+  description: "Professional portfolio showcasing projects, skills, and certifications of Mohammed Adeeb Ahmed Khan",
     generator: 'v0.dev'
 }
 
